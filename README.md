@@ -1,6 +1,7 @@
 # Homebrew tap
 
 ```bash
+brew trust --cask b02872626-ctrl/tap/sidesnap
 brew install --cask b02872626-ctrl/tap/sidesnap
 ```
 
