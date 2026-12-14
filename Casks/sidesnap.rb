@@ -1,6 +1,6 @@
 cask "sidesnap" do
-  version "1.0.8"
-  sha256 "1cb8a3bfe0a7e0e75a180c9917cab0135ff27e4b161e21ebcd9472fa6ca6184b"
+  version "1.0.9"
+  sha256 "ea83f494d662040df3573dcb1cbc51e121845de89a98b460d49f334f5d99ce83"
 
   url "https://sidesnap.typewellapp.workers.dev/updates/Sidesnap-#{version}.dmg"
   name "Sidesnap"
